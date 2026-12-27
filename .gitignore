@@ -1,0 +1,7 @@
+classes/
+compiled/
+out/
+*.apk
+*.keystore
+*.jks
+*.idsig
