@@ -21,11 +21,12 @@ def squiggle(x,y,w,amp,phase=0):
 squiggle(cx-300,cy-140,210,42); squiggle(cx+90,cy-140,210,42,2)
 squiggle(cx-320,cy-10,230,46,1); squiggle(cx+90,cy-10,230,46,3)
 squiggle(cx-270,cy+125,190,40,2); squiggle(cx+85,cy+125,190,40,0)
-out=os.path.expanduser("~/workspace/your_files/rakkez-maaya-apk/qawem-logo-v17.png")
+out="qawem-logo.png"
 img.save(out)
-img.resize((512,512),Image.LANCZOS).save(os.path.expanduser("~/workspace/build/rakkez-maaya-v17/assets/logo.png"))
+os.makedirs("assets",exist_ok=True)
+img.resize((512,512),Image.LANCZOS).save("assets/logo.png")
 sizes={"mdpi":48,"hdpi":72,"xhdpi":96,"xxhdpi":144,"xxxhdpi":192}
-base=os.path.expanduser("~/workspace/build/rakkez-maaya-v17/res")
+base="res"
 for name,sz in sizes.items():
     img.resize((sz,sz),Image.LANCZOS).save(f"{base}/mipmap-{name}/ic_launcher.png")
     m=Image.new("L",(sz,sz),0); ImageDraw.Draw(m).ellipse([0,0,sz,sz],fill=255)
@@ -39,7 +40,7 @@ print("done",out)
 # padlock overlay (simple, dark with light outline) - redraw on top and re-save all
 from PIL import Image, ImageDraw
 import os
-img=Image.open(os.path.expanduser("~/workspace/your_files/rakkez-maaya-apk/qawem-logo-v17.png")).convert("RGBA")
+img=Image.open("qawem-logo.png").convert("RGBA")
 d=ImageDraw.Draw(img,"RGBA")
 cx,cy=512,560
 # shackle
@@ -49,11 +50,12 @@ d.rounded_rectangle([cx-150,cy-150,cx+150,cy+170],radius=36,fill=(10,34,46,255),
 # keyhole
 d.ellipse([cx-38,cy-50,cx+38,cy+26],fill=(143,227,245,255))
 d.polygon([(cx-22,cy+10),(cx+22,cy+10),(cx+34,cy+95),(cx-34,cy+95)],fill=(143,227,245,255))
-out=os.path.expanduser("~/workspace/your_files/rakkez-maaya-apk/qawem-logo-v17.png")
+out="qawem-logo.png"
 img.save(out)
-img.resize((512,512),Image.LANCZOS).save(os.path.expanduser("~/workspace/build/rakkez-maaya-v17/assets/logo.png"))
+os.makedirs("assets",exist_ok=True)
+img.resize((512,512),Image.LANCZOS).save("assets/logo.png")
 sizes={"mdpi":48,"hdpi":72,"xhdpi":96,"xxhdpi":144,"xxxhdpi":192}
-base=os.path.expanduser("~/workspace/build/rakkez-maaya-v17/res")
+base="res"
 for name,sz in sizes.items():
     img.resize((sz,sz),Image.LANCZOS).save(f"{base}/mipmap-{name}/ic_launcher.png")
     m=Image.new("L",(sz,sz),0); ImageDraw.Draw(m).ellipse([0,0,sz,sz],fill=255)

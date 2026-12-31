@@ -1,35 +1,10 @@
 {
- "versionCode": 58,
- "versionName": "2.24-personal.22",
+ "versionCode": 76,
+ "versionName": "2.24-personal.38",
  "apkUrl": "",
  "fallbackUrl": "",
- "sha256": "7f39578386c068bf1b8724866eca4ad385f1bf2933d65eb9ddf64defc5619933",
- "notes": "شباك صغير بدل الزرار اللامع: مستطيل صغير بحدود رقيقة من غير لمعة ولا نبض، تحت يمين بالعربي وتحت شمال بالإنجليزي، فيه نوع الملف والوقت الفاضل وسهم، ودوسة عليه تفتح سجل التحديثات وسجل الإرشادات. والشريط العلوي ثابت فيه التايمر شمال وخروج طارئ ورجوع، ونص الإرشاد الطويل في سجل الإرشادات.\nالزوم وضع أفقي كامل: أول ما تكبّر بإصبعين أو دبل تيب التطبيق يدخل وضع أفقي وياخد الشاشة كلها والهيدر يختفي والشباك الصغير يفضل فوق شمال، ودوسة عليه ترجعك وضع رأسي لنفس الصفحة والشريط العلوي. التقليب أفقي يمين وشمال بس، ونفس السلوك لـPDF وWord وPowerPoint والصور.\nالصفحة تملأ الحواف: الصفحة بتملأ العرض من حرف لحرف من غير حواف بترولي فاضية ولا شريط فاضي فوق أو تحت، والشباك الصغير ليه مساحة محجوزة تحته فالكلام ما يعديش تحته.",
- "notesEn": "A small window instead of the glowing button: A small rectangle with a thin border and no glow or pulse, bottom right in Arabic and bottom left in English, showing the file type, time left and an arrow; tap it for the update log and instructions log. The fixed top bar has the timer on the left, emergency exit and back, and the long hint lives in the instructions log.\nZoom is full landscape: As soon as you pinch or double-tap to zoom, the app goes full landscape, the header disappears and the small window stays at the top left; tap it to return to portrait on the same page with the top bar. Paging is horizontal only, with the same behavior for PDF, Word, PowerPoint and images.\nPages fill the edges: The page fills the width edge to edge with no empty petrol margins and no empty strip above or below, and the small window has reserved space below it so text never passes under it.",
- "slides": [
-  {
-   "icon": "▣",
-   "title_ar": "شباك صغير بدل الزرار اللامع",
-   "title_en": "A small window instead of the glowing button",
-   "body_ar": "مستطيل صغير بحدود رقيقة من غير لمعة ولا نبض، تحت يمين بالعربي وتحت شمال بالإنجليزي، فيه نوع الملف والوقت الفاضل وسهم، ودوسة عليه تفتح سجل التحديثات وسجل الإرشادات. والشريط العلوي ثابت فيه التايمر شمال وخروج طارئ ورجوع، ونص الإرشاد الطويل في سجل الإرشادات.",
-   "body_en": "A small rectangle with a thin border and no glow or pulse, bottom right in Arabic and bottom left in English, showing the file type, time left and an arrow; tap it for the update log and instructions log. The fixed top bar has the timer on the left, emergency exit and back, and the long hint lives in the instructions log.",
-   "imageUrl": ""
-  },
-  {
-   "icon": "⤢",
-   "title_ar": "الزوم وضع أفقي كامل",
-   "title_en": "Zoom is full landscape",
-   "body_ar": "أول ما تكبّر بإصبعين أو دبل تيب التطبيق يدخل وضع أفقي وياخد الشاشة كلها والهيدر يختفي والشباك الصغير يفضل فوق شمال، ودوسة عليه ترجعك وضع رأسي لنفس الصفحة والشريط العلوي. التقليب أفقي يمين وشمال بس، ونفس السلوك لـPDF وWord وPowerPoint والصور.",
-   "body_en": "As soon as you pinch or double-tap to zoom, the app goes full landscape, the header disappears and the small window stays at the top left; tap it to return to portrait on the same page with the top bar. Paging is horizontal only, with the same behavior for PDF, Word, PowerPoint and images.",
-   "imageUrl": ""
-  },
-  {
-   "icon": "✓",
-   "title_ar": "الصفحة تملأ الحواف",
-   "title_en": "Pages fill the edges",
-   "body_ar": "الصفحة بتملأ العرض من حرف لحرف من غير حواف بترولي فاضية ولا شريط فاضي فوق أو تحت، والشباك الصغير ليه مساحة محجوزة تحته فالكلام ما يعديش تحته.",
-   "body_en": "The page fills the width edge to edge with no empty petrol margins and no empty strip above or below, and the small window has reserved space below it so text never passes under it.",
-   "imageUrl": ""
-  }
- ]
+ "sha256": "81c7249ba4ff2deb6d3c690bcef0d027720d8d12b1fb0dab0d5342031a61d006",
+ "notes": "نسخة شخصية: اللغة أول حاجة في أول فتح، شيل Firebase ومزامنة Supabase اختيارية على مشروع المستخدم، كارت سبب خروج صغير فوق الفيديو، صورة حساب من المعرض بإذن، ومراجعة كود وإصلاحات أمان. بياناتك تفضل، والخروج الطارئ بسبب وتأكيد من غير باسورد.",
+ "notesEn": "Personal build: language first on first launch, Firebase removed with optional Supabase sync on the user's own project, small exit-reason card above the video, profile photo from gallery with permission, and a code review with security fixes. Your data stays; emergency exit needs a written reason and confirmation, no password.",
+ "slides": []
 }

@@ -1,7 +1,15 @@
 classes/
 compiled/
 out/
+manual/
+libs/
 *.apk
+*.aab
 *.keystore
 *.jks
 *.idsig
+*.dex
+*.class
+.env
+*.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*
